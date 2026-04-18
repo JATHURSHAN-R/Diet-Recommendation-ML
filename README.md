@@ -33,6 +33,7 @@ A machine learning pipeline that predicts personalized dietary recommendations f
 │   ├── 04_IT24102064_FeatureSelection.ipynb   ← Random Forest feature selection
 │   ├── 05_IT24102104_Scaling.ipynb       ← Min-Max Scaling
 │   └── 06_IT24102105_OutlierRemoval.ipynb    ← IQR Outlier Removal
+│   └── 07_IT24102094_DecisionTree.ipynb      ← Decision Tree Regressor (Model Training & Evaluation)
 └── results/
     └── Plots.pdf                          ← EDA and preprocessing visualizations
 ```
